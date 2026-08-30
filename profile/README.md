@@ -40,8 +40,7 @@ Summa is a **local-first** personal finance application that works entirely on y
 | Repository | Description |
 |:-----------|:------------|
 | **[summa-docs](https://github.com/Project-Summa/summa-docs)** | 📖 Documentation, architecture and project governance |
-| **[summa-android](https://github.com/Project-Summa/summa-android)** | 🤖 Native Android client |
-| **[summa-ios](https://github.com/Project-Summa/summa-ios)** | 🍎 Native iOS client |
+| **[summa-mobile](https://github.com/Project-Summa/summa-mobile)** | 📱 Cross-platform mobile client (Flutter) |
 | **[summa](https://github.com/Project-Summa/summa)** | ⚙️ Open-source synchronization backend |
 | **[summa-website](https://github.com/Project-Summa/summa-website)** | 🌐 Official website and documentation portal |
 
@@ -80,6 +79,6 @@ Summa is in **Phase 0 — Foundation**. We are establishing architecture, docume
 
 **Built with ❤️ for people who believe financial privacy is a right, not a privilege.**
 
-[Docs](https://github.com/Project-Summa/summa-docs) · [Android](https://github.com/Project-Summa/summa-android) · [iOS](https://github.com/Project-Summa/summa-ios) · [Backend](https://github.com/Project-Summa/summa)
+[Docs](https://github.com/Project-Summa/summa-docs) · [Mobile](https://github.com/Project-Summa/summa-mobile) · [Backend](https://github.com/Project-Summa/summa)
 
 </div>

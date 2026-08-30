@@ -15,7 +15,6 @@ Summa development happens across multiple repositories:
 | Repository | Description |
 |---|---|
 | [`summa-docs`](https://github.com/Project-Summa/summa-docs) | Documentation, architecture and project governance |
-| [`summa-android`](https://github.com/Project-Summa/summa-android) | Native Android client |
-| [`summa-ios`](https://github.com/Project-Summa/summa-ios) | Native iOS client |
+| [`summa-mobile`](https://github.com/Project-Summa/summa-mobile) | Cross-platform mobile client (Flutter) |
 | [`summa`](https://github.com/Project-Summa/summa) | Open-source synchronization backend |
 | [`summa-website`](https://github.com/Project-Summa/summa-website) | Official website and documentation portal |

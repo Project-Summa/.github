@@ -48,8 +48,7 @@ Summa uses a multi-repo structure:
 | Repository | Description |
 |---|---|
 | `summa` | Central documentation, design files and project coordination |
-| `summa-android` | Android application |
-| `summa-ios` | iOS application |
+| `summa-mobile` | Cross-platform mobile application (Flutter) |
 | `summa-backend` | Optional self-hosted synchronization server |
 | `.github` | Organization-wide GitHub configuration |
 
@@ -198,22 +197,15 @@ Include:
 
 ## Code Style
 
-### Kotlin (Android)
+### Dart / Flutter (Mobile)
 
-- Follow the Kotlin Coding Conventions
-- Use ktlint for formatting
-- Use Detekt for static analysis
-- Prefer `val` over `var`
-- Prefer sealed classes for state
+- Follow the [Dart style guide](https://dart.dev/effective-dart/style) and [Flutter style guide](https://github.com/flutter/flutter/blob/master/docs/contributing/Style-guide-for-Flutter-repo.md)
+- Use `dart format` and `flutter analyze`
+- Enable strict analysis options (`strict-casts`, `strict-raw-types`)
+- Prefer `final` over `var` when the value won't change
+- Prefer `const` constructors where possible
 - Use meaningful names over short abbreviations
-- Write KDoc for public APIs
-
-### Swift (iOS)
-
-- Follow Swift API Design Guidelines
-- Use SwiftLint for formatting
-- Prefer value types where practical
-- Use meaningful names
+- Write `dartdoc` comments for public APIs
 
 ### Go (Backend)
 
