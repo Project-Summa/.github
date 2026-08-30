@@ -51,7 +51,7 @@ Summa is a **local-first** personal finance application that works entirely on y
 | Phase | Name | Focus |
 |:-----:|:-----|:------|
 | 0 | **Foundation** | Documentation, architecture and development standards |
-| 1 | **Local First MVP** | Android application with local-only financial tracking |
+| 1 | **Local First MVP** | Mobile application (Flutter) with local-only financial tracking |
 | 2 | **Smart Features** | OCR, bank import, smart categorization |
 | 3 | **Self-Hosted Platform** | Synchronization server, multi-device support |
 | 4 | **Summa Cloud** | Managed cloud hosting, billing and premium features |
