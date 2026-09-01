@@ -12,7 +12,7 @@
 | Released versions | Yes |
 | Older releases | No |
 
-Security fixes are applied to the current main branch and the latest release.
+Security fixes are applied to the current master branch and the latest release.
 
 ---
 

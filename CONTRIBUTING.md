@@ -47,9 +47,10 @@ Summa uses a multi-repo structure:
 
 | Repository | Description |
 |---|---|
-| `summa` | Central documentation, design files and project coordination |
+| `summa-docs` | Documentation, architecture and project governance |
 | `summa-mobile` | Cross-platform mobile application (Flutter) |
-| `summa-backend` | Optional self-hosted synchronization server |
+| `summa` | Optional self-hosted synchronization backend |
+| `summa-website` | Official website and documentation portal |
 | `.github` | Organization-wide GitHub configuration |
 
 Each platform repository has its own issue tracking and release cycle.
