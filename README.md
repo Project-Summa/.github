@@ -18,4 +18,4 @@ Summa development happens across multiple repositories:
 | [`summa-mobile`](https://github.com/Project-Summa/summa-mobile) | Cross-platform mobile client (Flutter) |
 | [`summa`](https://github.com/Project-Summa/summa) | Open-source synchronization backend |
 | [`summa-website`](https://github.com/Project-Summa/summa-website) | Official website and documentation portal |
-| [`summa-cloud`](https://github.com/Project-Summa/summa-cloud) | Cloud deployment and operations (private) |
+| `summa-cloud` | Cloud deployment and operations (private — link only for org members) |
